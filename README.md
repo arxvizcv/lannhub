@@ -13,6 +13,6 @@
   
 - [**神器**](https://lannhub.cn/Gadget/) 分享Thunderbird, Python 等让人能省事的软件等
   
-- [**淘宝店铺**](https://lannhub.cn/Shop/) 两款产品：邮箱数据&本地部署，先看[产品介绍](Desc.md)再下单嗷😄。
+- [**淘宝店铺**](https://lannhub.cn/Shop/) 两款产品：邮箱数据&本地部署，先看[产品介绍](https://lannhub.cn/Desc/))再下单嗷😄。
   
 - **[其他](https://lannhub.cn/Misc/)** 没有想好该归什么类的
