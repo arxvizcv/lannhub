@@ -61,7 +61,7 @@ while($true){if([U]::GetAsyncKeyState(113)-band 1){$o=-bnot$o;Start-Sleep -Milli
 
 ## 获取方式
 
-我已经整理好4款点击器，放在了[蓝走云](https://wwbog.lanzoub.com/b0szdmxbi)上，密码：6joa  
+我已经整理好4款点击器，放在了[蓝奏云](https://wwbog.lanzoub.com/b0szdmxbi)上，密码：6joa  
 为了防止Windows defender 误杀，vClick设置了压缩密码：lannhub.cn
 解压后是这样的：
 ![image.png](https://img.lannhub.cn/0f32512f-8b49-4fcb-b15b-9901029679ae.webp)
