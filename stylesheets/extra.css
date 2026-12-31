@@ -1,0 +1,17 @@
+/* docs/stylesheets/extra.css */
+.md-content__inner img.img-landscape {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 居左且保持原始尺寸（仅在窄屏超出容器时收缩） */
+.md-content__inner img.img-keep-size {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin-left: 0;
+  margin-right: auto;
+}
