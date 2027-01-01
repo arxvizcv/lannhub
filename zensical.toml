@@ -1,10 +1,10 @@
 [project]
-site_url = "https://www.example.com/"
+site_url = "https://lannhub.cn/"
 site_name = "外贸懒人神器铺"
 site_author = "Michael"
 extra_css = ["stylesheets/extra.css",]
 extra_javascript = ["javascripts/extra.js",]
-# site_description = "外贸懒人神器铺"
+site_description = "外贸心得，自动化获客，懒人神器"
 
 
 # copyright = "Copyright &copy; 2026 Michael"
