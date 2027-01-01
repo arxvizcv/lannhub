@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
       <url>
-        <loc>https://www.example.com/</loc>
+        <loc>https://lannhub.cn/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Gadget/</loc>
+        <loc>https://lannhub.cn/Gadget/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Gadget/API/</loc>
+        <loc>https://lannhub.cn/Gadget/API/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Laziness/</loc>
+        <loc>https://lannhub.cn/Laziness/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Laziness/AutoClick/</loc>
+        <loc>https://lannhub.cn/Laziness/AutoClick/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Misc/</loc>
+        <loc>https://lannhub.cn/Misc/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Shop/</loc>
+        <loc>https://lannhub.cn/Shop/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Shop/Desc/</loc>
+        <loc>https://lannhub.cn/Shop/Desc/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Trade/</loc>
+        <loc>https://lannhub.cn/Trade/</loc>
       </url>
 </urlset>
