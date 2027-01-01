@@ -30,7 +30,6 @@
 你有没有好奇为什么既然是一个点击器，它为什么不是那种极致的快，并且还有抖动？感觉模仿人点击似的？嗯，感觉对了，干外贸的我初衷是为了让他辅助我爬数据，后来去官网发现人家就是一款专门给游戏辅助的软件,防止‘滑鼠手’，哈哈哈这个说法很有意思。
 ![滑鼠手.gif|700](https://img.lannhub.cn/%E6%BB%91%E9%BC%A0%E6%89%8B.gif)
 
-
 ## MouseClickTool
 
 既然，vClick是为游戏准备的，它里面有一些优化文件啥的，如果只要点击这个功能，文件一定能减小不少。这个是[拉姬云](https://lalaki.cn/)做的[MouseClickTool_minimal](https://github.com/lalakii/MouseClickTool),仅仅有5kb大小：
@@ -39,16 +38,15 @@
 间隔可以设置成1毫秒，它的CPS可以达到60
 ![long.svg](https://img.lannhub.cn/long.webp)
 
-
 ## 拉希电击器
 
 你觉得5k还差点意思，有没有那种更小的？ 有滴兄嘚, 来看下这款 [拉希电击器](https://lx.9o0d.top/),它只有2kb大小。朴实无华，界面没有任何其他花哨的东西，启动方式默认是Ctrl+Alt+F7，CPS也能达到60
 ![image.png|orig](https://img.lannhub.cn/7a5af73f-c8da-4482-89d9-b0193b0aecc9.webp)
 
-
 ## PowerShell脚本
 
 既然我们不关注界面，那么能不能更小一点？自动电击器的本质就是调用 Win32 API 里面的 SendInput()函数来执行点击。其实可以用PowerShell脚本来执行，下面是代码：
+
 ```powershell
 $d='using System.Runtime.InteropServices;public class U{[DllImport("user32.dll")]public static extern void mouse_event(int f,int x,int y,int d,int e);[DllImport("user32.dll")]public static extern short GetAsyncKeyState(int k);}'
 Add-Type -TypeDefinition $d;$o=0
@@ -58,10 +56,12 @@ while($true){if([U]::GetAsyncKeyState(113)-band 1){$o=-bnot$o;Start-Sleep -Milli
 复制脚代码保存为ps1文件，右键使用Powershell运行，再按下F2就可以自动点击了，很暴力的那种自动点击。 有多暴力呢，大概这样：1981CPS，这是我电脑的极限了，哈哈哈。
 ![image.png](https://img.lannhub.cn/5f180f20-46ff-47e8-bc4d-fab66fd06176.webp)
 
-
 ## 获取方式
 
-我已经整理好4款点击器，放在了[蓝奏云](https://wwbog.lanzoub.com/b0szdmxbi)上，密码：6joa  
+我已经整理好4款点击器，放在了[蓝奏云](https://wwbog.lanzoub.com/b0szen9yj
+)上，密码：fi07  
+![image.png](https://img.lannhub.cn/1798777456.webp)
+
 为了防止Windows defender 误杀，vClick设置了压缩密码：lannhub.cn
 解压后是这样的：
 ![image.png](https://img.lannhub.cn/0f32512f-8b49-4fcb-b15b-9901029679ae.webp)
