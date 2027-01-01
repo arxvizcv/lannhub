@@ -4,19 +4,19 @@
         <loc>https://www.example.com/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/API/</loc>
-      </url>
-      <url>
-        <loc>https://www.example.com/AutoClick/</loc>
-      </url>
-      <url>
         <loc>https://www.example.com/Desc/</loc>
       </url>
       <url>
         <loc>https://www.example.com/Gadget/</loc>
       </url>
       <url>
+        <loc>https://www.example.com/Gadget/API/</loc>
+      </url>
+      <url>
         <loc>https://www.example.com/Laziness/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/Laziness/AutoClick/</loc>
       </url>
       <url>
         <loc>https://www.example.com/Misc/</loc>
