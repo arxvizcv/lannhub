@@ -4,9 +4,6 @@
         <loc>https://www.example.com/</loc>
       </url>
       <url>
-        <loc>https://www.example.com/Desc/</loc>
-      </url>
-      <url>
         <loc>https://www.example.com/Gadget/</loc>
       </url>
       <url>
@@ -23,6 +20,9 @@
       </url>
       <url>
         <loc>https://www.example.com/Shop/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/Shop/Desc/</loc>
       </url>
       <url>
         <loc>https://www.example.com/Trade/</loc>
