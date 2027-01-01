@@ -8,14 +8,14 @@
 
 借助这个网站我准备做如下内容：
 
-* **[外贸](Trade.md)** 客户开发，客户背调，客户维护等
+* **[外贸](https://lannhub.cn/Trade/)** 客户开发，客户背调，客户维护等
 
-* [**懒人**](Laziness.md) 自动化获客，脚本使用，等懒人工具
+* [**懒人**](https://lannhub.cn/Laziness/) 自动化获客，脚本使用，等懒人工具
 
-* [**神器**](Gadget.md) 分享Thunderbird, Python 等让人能省事的软件等
+* [**神器**](https://lannhub.cn/Gadget/) 分享Thunderbird, Python 等让人能省事的软件等
 
-* [**淘宝店铺**](Shop.md)  两款产品：邮箱数据&本地部署，先看[产品介绍](Desc.md)再下单嗷😄。
+* [**淘宝店铺**](https://lannhub.cn/Shop/)  两款产品：邮箱数据&本地部署，先看[产品介绍](https://lannhub.cn/Desc/)再下单嗷😄。
 
-* **[其他](Misc.md)** 没有想好该归什么类的
+* **[其他](https://lannhub.cn/Misc/)** 没有想好该归什么类的
 
 君子善假于物，let's work smarter, not harder.
